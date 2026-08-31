@@ -7,7 +7,7 @@ import CircularCursor from "@/components/cursor/circularCursor";
 export const metadata = {
   title: "Matang Mehra",
   description:
-    "CloudTrains is a global AI, SaaS, and app development company building scalable digital products for startups and enterprises. We develop custom AI solutions, mobile apps, D2C and ecommerce platforms, and cloud-powered systems across USA, UK, India, Dubai, MENA, and Australia.",
+    "",
 };
 
 export default function RootLayout({ children }) {
