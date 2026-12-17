@@ -31,9 +31,9 @@ export default function Footer() {
     <ScrollReveal>
       <main
         id="footer"
-        className="relative flex items-center justify-center w-full mt-[32px] flex-col overflow-hidden"
+        className="relative flex items-center justify-center w-full px-4 md:px-0 mt-[32px] flex-col overflow-hidden"
       >
-        <div className="bg-[#3067FF] w-[300px] h-[300px] absolute -z-1 rounded-full blur-[115px] -left-30 -bottom-50"></div>
+        <div className="bg-[#3067FF] w-[300px] h-[300px] absolute -z-1 rounded-full blur-[115px] -left-30 -bottom-50 hidden md:block"></div>
         <FooterSection1 />
 
         <FooterSection2 IndiaTime={IndiaTime} />
@@ -45,7 +45,7 @@ export default function Footer() {
 function FooterSection1() {
   return (
     <section className="relative items-start max-w-[1600px] w-full border-0 backdrop-blur-sm rounded-4xl border-white/10 bg-[var(--glass-background)]/40 p-[44.6px_44.6px_32px_44.6px] flex flex-col gap-12">
-      <div className="w-full grid grid-cols-4">
+      <div className="w-full grid grid-cols-1 gap-8 md:gap-0 md:grid-cols-4">
         {/* Logo, Subtitle & social links */}
         <ScrollReveal>
           <div className="flex flex-col items-start">
@@ -159,7 +159,7 @@ function FooterSection1() {
 
 function FooterSection2({ IndiaTime }) {
   return (
-    <section className="relative items-center max-w-[1600px] w-full border-0 bg-[var(--glass-background)]/40 backdrop-blur-sm rounded-4xl border-white/10 p-[14.6px_44.6px_14.6px_44.6px] flex gap-12 mt-[32px] mb-[32px] justify-between">
+    <section className="relative items-center max-w-[1600px] w-full border-0 bg-glass-bg/40 backdrop-blur-sm rounded-4xl border-white/10 p-[14.6px_44.6px_14.6px_44.6px] grid grid-cols-1 md:flex gap-12 mt-[32px] mb-[32px] justify-between">
       <div className="flex gap-6">
         <span className="text-white/60 uppercase tracking-widest text-[13px]">
           © 2026 Matang mehra

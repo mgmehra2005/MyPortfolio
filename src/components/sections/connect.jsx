@@ -65,7 +65,7 @@ export default function Contact() {
         />
 
         {/* Cards Section */}
-        <div className="flex gap-6 w-full justify-between overflow-hidden">
+        <div className="grid grid-cols-2 md:flex gap-6 w-full justify-between overflow-hidden">
             {socialLinks.map((social, idx) => <Cards platform={social.platform} username={social.username} link={social.link} icon={social.icon} key={idx}/>)}
         </div>
       </section>
@@ -75,7 +75,7 @@ export default function Contact() {
 
 function Cards({ platform, username, link, icon }) {
   return (
-    <div className="group h-54 w-54 perspective-1000 cursor-pointer">
+    <div className="group h-30 w-30 md:h-54 md:w-54 perspective-1000 cursor-pointer">
       {/* Inner wrapper for 3D transform */}
       <div className="relative h-full w-full transition-transform duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
         {/* Front Face: Icon */}
