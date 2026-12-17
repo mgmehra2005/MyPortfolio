@@ -19,3 +19,52 @@ node_modules/
 .next/
 
 package-lock.json
+
+# Local environment and credentials
+.env
+.env.*
+*.env
+*.env.*
+!*.env.example
+!*.env.sample
+!*.env.template
+.envrc
+.npmrc
+.pypirc
+.netrc
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.p8
+*.p10
+*.p11
+*.jks
+*.keystore
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+
+# Local credential directories and secret files
+.ssh/
+.aws/
+.azure/
+.gcloud/
+.vercel/
+secrets/
+credentials/
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+*-credentials.json
+service-account*.json
+
+# Logs may contain local or credential data
+*.log
+logs/
