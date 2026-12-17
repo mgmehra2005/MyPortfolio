@@ -66,7 +66,15 @@ export default function Contact() {
 
         {/* Cards Section */}
         <div className="grid grid-cols-2 md:flex gap-6 w-full justify-between overflow-hidden">
-            {socialLinks.map((social, idx) => <Cards platform={social.platform} username={social.username} link={social.link} icon={social.icon} key={idx}/>)}
+          {socialLinks.map((social, idx) => (
+            <Cards
+              platform={social.platform}
+              username={social.username}
+              link={social.link}
+              icon={social.icon}
+              key={idx}
+            />
+          ))}
         </div>
       </section>
     </main>
@@ -77,18 +85,26 @@ function Cards({ platform, username, link, icon }) {
   return (
     <div className="group h-30 w-30 md:h-54 md:w-54 perspective-1000 cursor-pointer">
       {/* Inner wrapper for 3D transform */}
-      <div className="relative h-full w-full transition-transform duration-500 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
+      <Link href={link} className="relative h-full w-full block transition-transform duration-500 transform-3d group-hover:transform-[rotateY(180deg)]">
         {/* Front Face: Icon */}
-        <div className="absolute inset-0 h-full w-full [backface-visibility:hidden] border-white/10 bg-[var(--glass-background)]/40 rounded-3xl flex items-center justify-center">
-            <Image src={`/img/social-media-icons/${icon}`} className="" width={100} height={100} alt={`Matang Mehra - ${platform}`}/>
+        <div className="absolute inset-0 h-full w-full backface-hidden border-white/10 bg-glass-bg/40 rounded-3xl flex items-center justify-center">
+          <Image
+            src={`/img/social-media-icons/${icon}`}
+            className=""
+            width={100}
+            height={100}
+            alt={`Matang Mehra - ${platform}`}
+          />
         </div>
 
         {/* Back Face: Platform name and username */}
-        <Link href={link} className="absolute inset-0 h-full w-full [backface-visibility:hidden] [transform:rotateY(180deg)] bg-[#161717]/60 rounded-3xl flex items-center justify-center text-white p-4 flex-col">
+        <div
+          className="absolute inset-0 h-full w-full backface-hidden transform-[rotateY(180deg)] bg-[#161717]/60 rounded-3xl flex items-center justify-center text-white p-4 flex-col"
+        >
           <h4 className="font-bold mb-3 text-4xl">{platform}</h4>
           <p className="text-center font-semibold text-white/70">{username}</p>
-        </Link>
-      </div>
+        </div>
+      </Link>
     </div>
   );
 }
