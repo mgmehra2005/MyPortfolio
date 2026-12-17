@@ -128,20 +128,20 @@ export default function Overview() {
   return (
     <ScrollReveal>
       <section
-        className="flex items-center justify-center w-full pt-[128px]"
+        className="flex items-center justify-center w-full pt-32"
         id="overview"
       >
         {/* bg-[var(--glass-background)] */}
-        <div className="max-w-[1600px] w-full border-1 rounded-4xl border-white/10 overflow-hidden bg-[var(--glass-background)]/40">
+        <div className="max-w-[1600px] w-full m-3 md:m-0 border rounded-4xl border-white/10 overflow-hidden bg-(--glass-background)/40">
           {/* top section */}
-          <div className="relative py-[16px] px-[40px] w-full">
-            <div className="flex justify-between w-full gap-3 items-center">
-              <h6 className="uppercase flex gap-3 text-[12px] shrink-0 mx-3 tracking-widest">
+          <div className="relative py-4 px-4 md:px-10 w-full">
+            <div className="flex flex-col md:flex-row justify-between w-full gap-3 place-content-start md:items-center">
+              <h6 className="uppercase md:flex gap-3 text-[12px] shrink-0 mx-3 tracking-widest">
                 <span className="text-white">Full stack development</span> /{" "}
                 <span className="text-white">AI</span> /{" "}
                 <span>Cyber Security Enthusiasts</span>{" "}
               </h6>
-              <div className="h-px w-full bg-white/10"></div>
+              <div className="h-px hidden md:block w-full bg-white/10"></div>
               <div className="uppercase text-white/50 flex items-center shrink-0 mx-3 tracking-widest text-[12px]">
                 AI-POWERED WEBSITES, APPS & DIGITAL PRODUCTS
               </div>
@@ -150,34 +150,33 @@ export default function Overview() {
           <div className="h-px w-full bg-white/10"></div>
 
           {/* middle section */}
-          <div className="relative px-[40px] flex flex-row justify-between h-full w-full">
+          <div className="relative px-4 md:px-[40px] flex flex-col md:flex-row justify-between h-full w-full overflow-hidden">
             {/* right section */}
-            <div className="relative flex flex-col items-start justify-center w-[60%] h-[500px] px-5 py-[40px]">
-              <span className="text-[var(--primary-color)] tracking-widest text-[28px] block mb-4 uppercase flex items-center gap-3 font-bold">
+            <div className="relative flex flex-col items-start justify-center w-full md:w-[60%] h-[500px] px-5 py-[40px]">
+              <span className="text-[var(--primary-color)] tracking-widest text-[28px] mb-4 uppercase flex items-center gap-3 font-bold">
                 Hi, I'm
               </span>
-              <h1 className="relative z-2 font-extrabold text-8xl max-w-[50%] leading-[110px] uppercase">
+              <h1 className="relative z-2 font-extrabold text-6xl md:text-8xl max-w-[50%] md:leading-[110px] uppercase">
                 Matang
-                <span className="text-[var(--primary-color)]">Mehra</span>
+                <span className="block md:inline text-(--primary-color)">Mehra</span>
               </h1>
-              <p className="max-w-[90%] mt-3 text-[20px]">
-                {/* Engineering secure, user-centric digital experiences that
-                transform ideas into high-performing products through web
-                development, SEO, and cybersecurity—building solutions designed
-                for real-world impact. */}
+              <p className="w-full md:max-w-[90%] mt-3 text-[20px] text-white/60 md:text-white">
                 Building secure, scalable digital experiences through full-stack development, AI, and modern web technologies.
               </p>
-              <div className="mt-8">
+              <div className="mt-8 grid md:flex gap-4 grid-cols-1">
                 <AnimatedButton className="bg-transparent font-border-0 text-white ">
                   Connect With Me
+                </AnimatedButton>
+                <AnimatedButton className="bg-(--primary-color) md:hidden border-none text-white ">
+                  More About Me
                 </AnimatedButton>
               </div>
             </div>
 
             {/* Vertical Divider */}
-            <div className="relative min-h-full w-px bg-white/10"></div>
+            <div className="relative min-h-full hidden md:block w-px bg-white/10"></div>
             {/* left Section */}
-            <div className="flex flex-col w-[30%] py-[20px] items-center justify-center text-wrap px-[20px]">
+            <div className="hidden md:flex flex-col w-[30%] py-[20px] items-center justify-center text-wrap px-[20px]">
               <div className="flex justify-start flex-col">
                 <p className="leading-[30px] text-white/80 text-justify text-[16px]">
                   I’m a B.Tech Computer Science student and full-stack web developer focused on building practical digital products. My work spans full-stack development, AI-integrated applications, UI/UX, SEO, and cybersecurity.
@@ -207,8 +206,8 @@ export default function Overview() {
           </div>
 
           {/* bottom section */}
-          <div className="h-px w-full bg-white/10"></div>
-          <div className="py-[16px] px-[40px] flex justify-between">
+          <div className="hidden md:block h-px w-full bg-white/10"></div>
+          <div className="py-[16px] px-[40px] hidden md:flex justify-between">
             <div className="flex flex-row gap-5 shrink-0 items-center justify-center">
               {/* Ping Dot Animation */}
               <div className="relative flex flex-col items-center justify-center gap-1">
