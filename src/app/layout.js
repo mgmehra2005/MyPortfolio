@@ -14,7 +14,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`h-full antialiased`}>
       <head>
-        <GoogleTagManager gtmId="GTM-YJFL3YDNQX" />
+        <GoogleTagManager gtmId="G-YJFL3YDNQX" />
       </head>
       <body className="relative min-h-full flex flex-col min-w-full items-center">
         <SmoothScroll>
